@@ -17,7 +17,7 @@
     "fs-extra": "^11.4.1",
     "glob": "^15.0.9",
     "luxon": "^3.7.2",
-    "marked": "^18.4.2"
+    "marked": "^18.4.4"
   },
   "devDependencies": {
     "serve": "^14.2.8"
